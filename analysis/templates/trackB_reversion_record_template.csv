@@ -1,0 +1,1 @@
+date,operator,sample_id,spec,batch,manufacturer,grade,nominal_od_mm,nominal_wall_mm,measured_od_mm,measured_wall_mm,SDR,specimen_id,sampling_position,mark_distance_mm,L0_mm,L1_mm,reversion_pct,temperature_c,duration_min,reading_no,equipment_id,notes

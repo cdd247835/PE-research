@@ -1,0 +1,334 @@
+{
+  "counts": {
+    "files": 5,
+    "workbooks_with_pipe_tests": 4,
+    "ash_replicates": 86,
+    "ash_blocks": 28,
+    "dimension_measurements": 300,
+    "dimension_spec_rows": 50,
+    "reversion_measurements": 124,
+    "hydrostatic_specimens": 24,
+    "elongation_measurements": 39,
+    "carbon_black_replicates": 15,
+    "density_replicates": 24,
+    "crucible_tare": 15
+  },
+  "ash": {
+    "pipe_primary_blocks": 21,
+    "duplicate_formula_error_blocks": 6,
+    "mislabeled_retest_blocks": 1,
+    "blocks_with_mean_subset": 6,
+    "blocks_with_rounding_mismatch": 3,
+    "round_pair_ratios": [
+      {
+        "sample_id": "7551-160",
+        "a_round_seq": 1,
+        "b_round_seq": 2,
+        "ratio_b_over_a": 0.2938244766433346
+      },
+      {
+        "sample_id": "7551-160",
+        "a_round_seq": 1,
+        "b_round_seq": 3,
+        "ratio_b_over_a": 0.1699797953392119
+      },
+      {
+        "sample_id": "7551-160",
+        "a_round_seq": 2,
+        "b_round_seq": 3,
+        "ratio_b_over_a": 0.5785079489669123
+      },
+      {
+        "sample_id": "7552-25",
+        "a_round_seq": 1,
+        "b_round_seq": 2,
+        "ratio_b_over_a": 0.16673595131673663
+      },
+      {
+        "sample_id": "7552-50",
+        "a_round_seq": 1,
+        "b_round_seq": 2,
+        "ratio_b_over_a": 1.0809671374701388
+      },
+      {
+        "sample_id": "7553-75",
+        "a_round_seq": 1,
+        "b_round_seq": 2,
+        "ratio_b_over_a": 0.11330023108283088
+      },
+      {
+        "sample_id": "7554-110",
+        "a_round_seq": 1,
+        "b_round_seq": 2,
+        "ratio_b_over_a": 0.24736019286537597
+      },
+      {
+        "sample_id": "7555-225",
+        "a_round_seq": 1,
+        "b_round_seq": 2,
+        "ratio_b_over_a": 0.3184863486935665
+      }
+    ],
+    "crucible_pair_ratios": [
+      {
+        "sample_id": "7551-160",
+        "a_variant": "",
+        "b_variant": "石英",
+        "ratio_b_over_a": 1.211767546948909
+      },
+      {
+        "sample_id": "7551-160",
+        "a_variant": "",
+        "b_variant": "石英",
+        "ratio_b_over_a": 4.12412049803407
+      },
+      {
+        "sample_id": "7551-160",
+        "a_variant": "",
+        "b_variant": "石英",
+        "ratio_b_over_a": 7.128891669334607
+      }
+    ],
+    "location_pair_ratios": [
+      {
+        "sample_id": "8379-110",
+        "a_variant": "",
+        "b_variant": "浅",
+        "ratio_b_over_a": 0.4791671485445208
+      },
+      {
+        "sample_id": "8379-110",
+        "a_variant": "",
+        "b_variant": "深",
+        "ratio_b_over_a": 1.5153555482033536
+      },
+      {
+        "sample_id": "8379-110",
+        "a_variant": "浅",
+        "b_variant": "深",
+        "ratio_b_over_a": 3.1624779637048874
+      }
+    ]
+  },
+  "reversion": {
+    "blocks_with_partial_summary_range": 2,
+    "n_blocks": 10,
+    "min_mean_pct": 1.1933333333333327,
+    "max_mean_pct": 2.517500000000002,
+    "sdr_vs_mean": [
+      {
+        "sample_id": "8382-32*3.0",
+        "SDR": 10.666666666666666,
+        "mean_all": 2.517500000000002
+      },
+      {
+        "sample_id": "7552-25*2.3",
+        "SDR": 10.869565217391305,
+        "mean_all": 2.1633333333333327
+      },
+      {
+        "sample_id": "8383-25*2.3",
+        "SDR": 10.869565217391305,
+        "mean_all": 2.4187499999999993
+      },
+      {
+        "sample_id": "8381-50*4.6",
+        "SDR": 10.869565217391305,
+        "mean_all": 2.1412499999999994
+      },
+      {
+        "sample_id": "8380-75*4.5",
+        "SDR": 16.666666666666668,
+        "mean_all": 1.8487500000000008
+      },
+      {
+        "sample_id": "7553-75*4.5",
+        "SDR": 16.666666666666668,
+        "mean_all": 1.4349999999999998
+      },
+      {
+        "sample_id": "7553-110*6.6",
+        "SDR": 16.666666666666668,
+        "mean_all": 1.1933333333333327
+      },
+      {
+        "sample_id": "7555-225*13.4",
+        "SDR": 16.791044776119403,
+        "mean_all": 1.3529166666666665
+      },
+      {
+        "sample_id": "7551-160*9.5",
+        "SDR": 16.842105263157894,
+        "mean_all": 1.3274999999999988
+      },
+      {
+        "sample_id": "8379-110*5.3",
+        "SDR": 20.754716981132077,
+        "mean_all": 1.9087500000000013
+      }
+    ]
+  },
+  "dimension": {
+    "all_od_above_spec": [
+      {
+        "sample_id": "8612 63*32",
+        "round_seq": 1,
+        "feature": "平均外径32",
+        "n": 8,
+        "min_mm": 32.4,
+        "max_mm": 32.4,
+        "spec_low": 32.0,
+        "spec_high": 32.3
+      },
+      {
+        "sample_id": "7553-75*4.5",
+        "round_seq": 1,
+        "feature": "外径",
+        "n": 8,
+        "min_mm": 75.7,
+        "max_mm": 76.0,
+        "spec_low": 75.0,
+        "spec_high": 75.5
+      },
+      {
+        "sample_id": "7553-75*4.5",
+        "round_seq": 2,
+        "feature": "外径",
+        "n": 8,
+        "min_mm": 75.6,
+        "max_mm": 75.6,
+        "spec_low": 75.0,
+        "spec_high": 75.5
+      },
+      {
+        "sample_id": "7556-50*3.0",
+        "round_seq": 1,
+        "feature": "外径",
+        "n": 8,
+        "min_mm": 50.5,
+        "max_mm": 50.5,
+        "spec_low": 50.0,
+        "spec_high": 50.4
+      },
+      {
+        "sample_id": "7556-50*3.0",
+        "round_seq": 2,
+        "feature": "外径",
+        "n": 8,
+        "min_mm": 50.5,
+        "max_mm": 50.5,
+        "spec_low": 50.0,
+        "spec_high": 50.4
+      }
+    ],
+    "wall_gt_50": [
+      {
+        "sample_id": "8613 90*32",
+        "feature": "主体壁厚32",
+        "min_mm": 3.02,
+        "max_mm": 325.0
+      }
+    ]
+  },
+  "elongation": {
+    "cross_sample_duplicate_groups": 2,
+    "duplicate_sample_ids": [
+      "7554-110*6.6 | 7555-225*13.4",
+      "7554-110*6.6 | 7555-225*13.4"
+    ],
+    "n_censored_rows": 11,
+    "n_blank_status_rows": 2
+  },
+  "hydrostatic": {
+    "n_specimens": 24,
+    "all_survived_100h": true,
+    "max_abs_pressure_diff_mpa": 0.0004978902953589
+  },
+  "carbon_black_density": {
+    "n_samples": 5,
+    "pearson_r": 0.9659868172033967,
+    "r2": 0.933130531010748,
+    "slope_density_per_pct_cb": 0.007319239234887707,
+    "intercept": 0.9430857670147372,
+    "samples": [
+      {
+        "sample_id": "7449",
+        "surface_type": "双光",
+        "thickness_mm": 1.5,
+        "carbon_black_mean_pct": 1.2780042559210523,
+        "carbon_black_sd_pct": 0.07159555034958848,
+        "n_cb": 3,
+        "density_mean_g_cm3": 0.9550115169882402,
+        "density_sd_g_cm3": 0.0003212364621932621,
+        "n_density": 3,
+        "linear_fit_pred_density": 0.952439785907028
+      },
+      {
+        "sample_id": "7450",
+        "surface_type": "双糙",
+        "thickness_mm": 1.5,
+        "carbon_black_mean_pct": 3.6831025207271204,
+        "carbon_black_sd_pct": 0.031264730666734936,
+        "n_cb": 3,
+        "density_mean_g_cm3": 0.9710885790940161,
+        "density_sd_g_cm3": 0.0005149729697038778,
+        "n_density": 3,
+        "linear_fit_pred_density": 0.970043275490557
+      },
+      {
+        "sample_id": "7451",
+        "surface_type": "双光",
+        "thickness_mm": 2.0,
+        "carbon_black_mean_pct": 1.2051667195617355,
+        "carbon_black_sd_pct": 0.03425150765057225,
+        "n_cb": 3,
+        "density_mean_g_cm3": 0.9487056673313826,
+        "density_sd_g_cm3": 0.0010293247850030325,
+        "n_density": 3,
+        "linear_fit_pred_density": 0.9519066705531344
+      },
+      {
+        "sample_id": "7452",
+        "surface_type": "双糙",
+        "thickness_mm": 2.0,
+        "carbon_black_mean_pct": 3.579121911869276,
+        "carbon_black_sd_pct": 0.030006392063356313,
+        "n_cb": 3,
+        "density_mean_g_cm3": 0.9676267270026324,
+        "density_sd_g_cm3": 9.353547631557028e-05,
+        "n_density": 3,
+        "linear_fit_pred_density": 0.9692822165385372
+      },
+      {
+        "sample_id": "7453",
+        "surface_type": NaN,
+        "thickness_mm": NaN,
+        "carbon_black_mean_pct": 2.1350442414084356,
+        "carbon_black_sd_pct": 0.026598030654715638,
+        "n_cb": 3,
+        "density_mean_g_cm3": 0.9599521246676644,
+        "density_sd_g_cm3": 0.00020254586163830258,
+        "n_density": 3,
+        "linear_fit_pred_density": 0.9587126665946749
+      }
+    ]
+  },
+  "tare": {
+    "n": 15,
+    "cv_pct_by_volume": [
+      {
+        "volume_ml": 50.0,
+        "n": 12,
+        "mean_g": 70.1773,
+        "cv_pct": 6.430189270873581
+      },
+      {
+        "volume_ml": 70.0,
+        "n": 3,
+        "mean_g": 71.7811,
+        "cv_pct": 9.43279046750136
+      }
+    ]
+  },
+  "findings_count": 20
+}

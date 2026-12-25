@@ -1,0 +1,1 @@
+date,operator,sample_id,spec_batch_manufacturer,location,location_definition,protocol,crucible_id,crucible_material,sample_mass_g,crucible_mass_g,crucible_plus_sample_g,crucible_plus_ash_g,ash_pct,furnace_id,temperature_c,time_min,blank_flag,qc_flag,exclusion_reason,notes

@@ -1,0 +1,2 @@
+﻿file_key,file_name,sheet,product_type,sample_id,interval_s,mass_1_g,mass_2_g,mass_3_g,mean_mass_g,mfr_recorded_g_10min,mfr_calc_g_10min,mfr_diff,source_row,source_col
+fittings_8610_8615,8610-8615管件.xlsx,MFR,fitting,8612 63*32,240.0,0.0954,0.096,0.0955,0.09563333333333335,0.23908333333333337,0.23908333333333337,0.0,6,2
